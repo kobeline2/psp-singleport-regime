@@ -53,3 +53,11 @@ python3 shonai/waterlevel/wl_flow_analysis.py --label run1 --lower-valid-mm 125 
 - 下池の平面積は未確定: 水位の傾きの比から約 1.63 m²、図面からの換算で約 1.89 m²(ポンプ分を引く前)。下池由来の絶対値はこの幅で動く。
   「下池は一定」という結論は、面積に依らない。
 - 先生のスクリプト・ドキュメント・ブランチの内容は変更していない。
+
+## R0001–R0036 の流量の比較(2026-11-29)
+
+追加実験 R0025–R0036 を、当初の実験 R0001–R0012 と同じ流量水準として扱えるかの検討。
+ファイルの確認結果(重複・取り違え)も含む。
+
+- メモ: [discharge_R0001-R0036.md](discharge_R0001-R0036.md)
+- 計算: `python shonai/waterlevel/q_runs_check.py S:/koshiba/raw`(numpy 不要)
