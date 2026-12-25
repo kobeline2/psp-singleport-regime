@@ -52,6 +52,24 @@
 | 1 | medium | low | high |
 | 2 | low | high | medium |
 
+### 残りの inflow と outflow の組み合わせ（2026-12-25 作成）
+
+inflow ブロック 1・2 は実施済み。残りの 6 本を、outflow の前の給水と兼ねる。inflow が終わったら水を抜かずに約 2 日静止させ、次の回に outflow を行う。
+
+| 組 | inflow（給水） | 静止 | outflow |
+|---|---|---|---|
+| 1 | high | 約 2 日 | medium |
+| 2 | medium | 約 2 日 | low |
+| 3 | low | 約 2 日 | high |
+| 4 | low | 約 2 日 | low |
+| 5 | high | 約 2 日 | high |
+| 6 | medium | 約 2 日 | medium |
+
+- 1 回の作業は「outflow → 排水 → 次の組の inflow」。作業は全部で 7 回、最短で 12 日。
+- 乱数で決めた順番のうち、inflow のブロック 3 と 4 だけを入れ替えた（1 回目を所要時間の短い high にするため。乱数ではなく都合による変更）。ブロック内の順番と outflow の順番は変えていない。
+- どの流量の outflow も、前の inflow が 2 通りになる（low：medium・low、medium：high・medium、high：low・high）。
+- 静止時間は毎回そろえ、開始前の水位と水面の動きを記録する。
+
 ## 評価
 
 - 長方形と同じ（隅渦は目視）。記録表に、どの隅か・いつ（水深）・どれくらい続いたか・判定範囲（例：円弧から 0.5 m 以内）を残す。
