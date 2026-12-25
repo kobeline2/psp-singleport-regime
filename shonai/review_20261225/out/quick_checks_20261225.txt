@@ -1,0 +1,75 @@
+### rv90_indices.py
+== outflow
+('low', 'B1') En 8.18e-05-0.000135 snr 0.699-1.15 res 0 spd_mm 0.313-0.399 phi 1-1 Iasym 0.069-0.098 Icirc -1.39e-06-4.64e-06 Irot 0.0058-0.00728 Iunst 0.234-0.315
+('low', 'B2') En 5.77e-05-7.87e-05 snr 0.493-0.672 res 0 spd_mm 0.263-0.304 phi 1-1 Iasym 0.0804-0.106 Icirc -3.18e-06-1.37e-06 Irot 0.00565-0.00662 Iunst 0.164-0.244
+('low', 'B3') En 5.99e-05-7.7e-05 snr 0.511-0.657 res 0 spd_mm 0.268-0.303 phi 1-1 Iasym 0.0756-0.11 Icirc -8.55e-08-1.28e-05 Irot 0.00567-0.0065 Iunst 0.159-0.234
+('low', 'B4') En 8.78e-05-0.000118 snr 0.749-1 res 0 spd_mm 0.326-0.38 phi 1-1 Iasym 0.0808-0.0986 Icirc -1.73e-06-1.18e-05 Irot 0.0057-0.00668 Iunst 0.507-0.673
+('medium', 'B1') En 5.22e-05-0.00013 snr 1.78-4.44 res 1 spd_mm 0.48-0.765 phi 1-1 Iasym 0.0568-0.153 Icirc 5.72e-06-2.74e-05 Irot 0.0032-0.00377 Iunst 0.319-0.423
+('medium', 'B2') En 1.9e-05-2.75e-05 snr 0.648-0.938 res 0 spd_mm 0.298-0.364 phi 1-1 Iasym 0.0799-0.109 Icirc -1.02e-06-2.7e-05 Irot 0.00288-0.00337 Iunst 0.171-0.911
+('medium', 'B3') En 1.83e-05-2.78e-05 snr 0.623-0.95 res 0 spd_mm 0.302-0.371 phi 1-1 Iasym 0.087-0.115 Icirc -8.61e-07-4.39e-05 Irot 0.00287-0.00328 Iunst 0.196-0.285
+('medium', 'B4') En 5.52e-05-6.74e-05 snr 1.88-2.3 res 0 spd_mm 0.522-0.578 phi 1-1 Iasym 0.071-0.127 Icirc -7.86e-07-2.88e-05 Irot 0.00302-0.00333 Iunst 0.674-0.837
+('high', 'B1') En 7.5e-05-0.000922 snr 5.77-70.8 res 4 spd_mm 0.827-2.69 phi 1-1 Iasym 0.0307-0.0497 Icirc 8.36e-06-9.03e-05 Irot 0.0028-0.0039 Iunst 0.573-0.879
+('high', 'B2') En 2.14e-05-3.26e-05 snr 1.64-2.5 res 0 spd_mm 0.459-0.505 phi 1-1 Iasym 0.0629-0.0972 Icirc -1.89e-05-1.19e-05 Irot 0.00197-0.00307 Iunst 0.506-1.43
+('high', 'B3') En 1.57e-05-2.39e-05 snr 1.2-1.83 res 0 spd_mm 0.431-0.52 phi 1-1 Iasym 0.063-0.0859 Icirc -5.66e-06-8.48e-06 Irot 0.00184-0.00311 Iunst 0.348-0.518
+('high', 'B4') En 6.52e-05-9.73e-05 snr 5.01-7.48 res 4 spd_mm 0.851-1.03 phi 1-1 Iasym 0.0489-0.113 Icirc -1.22e-06-3.29e-05 Irot 0.00193-0.00338 Iunst 0.629-0.706
+== inflow
+('low', 'B1') En 0.13-0.163 snr 1.11e+03-1.39e+03 res 4 spd_mm 12-13.5 phi 0.356-0.403 Iasym 0.113-0.404 Icirc -0.000793-0.00316 Irot 0.0968-0.107 Iunst 0.335-0.381
+('low', 'B2') En 0.0643-0.0776 snr 549-662 res 4 spd_mm 8.58-9.44 phi 0.506-0.557 Iasym 0.123-0.361 Icirc 0.00082-0.00539 Irot 0.0669-0.0787 Iunst 0.0694-0.0929
+('low', 'B3') En 0.053-0.0675 snr 452-577 res 4 spd_mm 7.82-8.82 phi 0.533-0.595 Iasym 0.178-0.381 Icirc 0.000491-0.00583 Irot 0.0609-0.0709 Iunst 0.0213-0.0382
+('low', 'B4') En 0.0491-0.061 snr 419-521 res 4 spd_mm 7.58-8.6 phi 0.538-0.605 Iasym 0.218-0.337 Icirc 0.00174-0.00764 Irot 0.056-0.0688 Iunst 0.0309-0.0533
+('medium', 'B1') En 0.128-0.164 snr 4.38e+03-5.61e+03 res 4 spd_mm 24-27.4 phi 0.332-0.408 Iasym 0.133-0.354 Icirc -0.00489-0.0027 Irot 0.0919-0.0982 Iunst 0.359-0.445
+('medium', 'B2') En 0.0618-0.0769 snr 2.11e+03-2.63e+03 res 4 spd_mm 17.2-19.4 phi 0.471-0.55 Iasym 0.248-0.286 Icirc -0.00707-0.00641 Irot 0.0622-0.0681 Iunst 0.076-0.113
+('medium', 'B3') En 0.0514-0.0635 snr 1.76e+03-2.17e+03 res 4 spd_mm 15.6-17.6 phi 0.523-0.602 Iasym 0.22-0.283 Icirc -0.00833-0.00723 Irot 0.056-0.0619 Iunst 0.0331-0.0667
+('medium', 'B4') En 0.0484-0.0574 snr 1.65e+03-1.96e+03 res 4 spd_mm 15.2-16.8 phi 0.547-0.619 Iasym 0.24-0.292 Icirc -0.01-0.00809 Irot 0.0529-0.0588 Iunst 0.0272-0.0447
+('high', 'B1') En 0.293-0.333 snr 2.25e+04-2.56e+04 res 4 spd_mm 55.6-59.4 phi 0.205-0.237 Iasym 0.137-0.307 Icirc -0.0131--0.00124 Irot 0.118-0.128 Iunst 0.352-0.414
+('high', 'B2') En 0.102-0.112 snr 7.87e+03-8.6e+03 res 4 spd_mm 33.9-35.9 phi 0.304-0.382 Iasym 0.213-0.232 Icirc -0.0108--0.00622 Irot 0.0698-0.0747 Iunst 0.0966-0.179
+('high', 'B3') En 0.0766-0.0865 snr 5.88e+03-6.65e+03 res 4 spd_mm 29.3-31.4 phi 0.396-0.453 Iasym 0.241-0.256 Icirc -0.0101--0.0066 Irot 0.0632-0.0674 Iunst 0.0373-0.0445
+('high', 'B4') En 0.0648-0.0754 snr 4.98e+03-5.79e+03 res 4 spd_mm 27-29.4 phi 0.442-0.494 Iasym 0.22-0.253 Icirc -0.00977--0.0084 Irot 0.0574-0.0632 Iunst 0.0413-0.063
+== per run (B4)
+R0001 low SI0 -0.47 SId -0.69 hf 51.40 Gq -2.25 dyjet -0.376 yjstd 0.062 bhalf 0.190 core(1.93,0.83) weak 0.75 shC 0.07 shCor 0.033 shPO 0.23 | En 0.052 phi 0.60 Ias 0.33 Ic +0.0076 Irot 0.061 org 0.13 Iun 0.034 q 0.339
+R0002 low SI0 -0.05 SId -0.28 hf NaN Gq -0.82 dyjet -0.082 yjstd 0.060 bhalf 0.152 core(2.06,1.27) weak 0.73 shC 0.07 shCor 0.034 shPO 0.22 | En 0.057 phi 0.59 Ias 0.22 Ic +0.0017 Irot 0.069 org 0.03 Iun 0.053 q 0.369
+R0003 low SI0 -0.02 SId -0.71 hf 65.89 Gq -2.51 dyjet -0.390 yjstd 0.058 bhalf 0.193 core(1.84,0.92) weak 0.67 shC 0.08 shCor 0.036 shPO 0.24 | En 0.061 phi 0.54 Ias 0.30 Ic +0.0065 Irot 0.061 org 0.11 Iun 0.041 q 0.331
+R0004 low SI0 -0.26 SId -0.68 hf 51.21 Gq -2.17 dyjet -0.382 yjstd 0.079 bhalf 0.193 core(1.87,0.80) weak 0.75 shC 0.07 shCor 0.033 shPO 0.23 | En 0.049 phi 0.61 Ias 0.34 Ic +0.0071 Irot 0.056 org 0.13 Iun 0.031 q 0.323
+R0005 medium SI0 0.46 SId 0.73 hf 45.50 Gq 2.62 dyjet 0.451 yjstd 0.051 bhalf 0.212 core(1.84,0.91) weak 0.33 shC 0.16 shCor 0.067 shPO 0.17 | En 0.057 phi 0.55 Ias 0.26 Ic -0.0100 Irot 0.057 org 0.18 Iun 0.028 q 0.576
+R0006 medium SI0 0.51 SId 0.74 hf 45.71 Gq 2.64 dyjet 0.454 yjstd 0.056 bhalf 0.209 core(1.74,0.91) weak 0.35 shC 0.15 shCor 0.066 shPO 0.16 | En 0.057 phi 0.55 Ias 0.24 Ic -0.0077 Irot 0.058 org 0.13 Iun 0.045 q 0.582
+R0007 medium SI0 -0.00 SId 0.32 hf NaN Gq 0.91 dyjet 0.117 yjstd 0.038 bhalf 0.153 core(1.96,1.29) weak 0.39 shC 0.11 shCor 0.055 shPO 0.23 | En 0.048 phi 0.62 Ias 0.29 Ic -0.0019 Irot 0.059 org 0.03 Iun 0.027 q 0.530
+R0008 medium SI0 -0.29 SId -0.73 hf 39.91 Gq -2.42 dyjet -0.446 yjstd 0.047 bhalf 0.204 core(1.87,0.89) weak 0.38 shC 0.14 shCor 0.062 shPO 0.18 | En 0.050 phi 0.59 Ias 0.26 Ic +0.0081 Irot 0.053 org 0.15 Iun 0.032 q 0.537
+R0009 high SI0 0.43 SId 0.75 hf 36.93 Gq 3.10 dyjet 0.499 yjstd 0.062 bhalf 0.239 core(1.78,0.98) weak 0.15 shC 0.34 shCor 0.129 shPO 0.22 | En 0.075 phi 0.44 Ias 0.22 Ic -0.0095 Irot 0.063 org 0.15 Iun 0.063 q 0.903
+R0010 high SI0 0.63 SId 0.75 hf 31.70 Gq 3.10 dyjet 0.508 yjstd 0.041 bhalf 0.224 core(1.78,0.98) weak 0.17 shC 0.31 shCor 0.118 shPO 0.18 | En 0.075 phi 0.45 Ias 0.22 Ic -0.0098 Irot 0.062 org 0.16 Iun 0.041 q 0.870
+R0011 high SI0 -0.03 SId 0.72 hf 46.81 Gq 2.83 dyjet 0.482 yjstd 0.055 bhalf 0.237 core(1.78,0.98) weak 0.14 shC 0.33 shCor 0.142 shPO 0.33 | En 0.069 phi 0.45 Ias 0.25 Ic -0.0084 Irot 0.058 org 0.14 Iun 0.050 q 0.862
+R0012 high SI0 0.65 SId 0.75 hf 30.99 Gq 2.88 dyjet 0.470 yjstd 0.045 bhalf 0.225 core(1.78,0.95) weak 0.19 shC 0.28 shCor 0.106 shPO 0.13 | En 0.065 phi 0.49 Ias 0.22 Ic -0.0094 Irot 0.057 org 0.16 Iun 0.047 q 0.810
+== Spearman (12 runs, B4): ['E_n', 'phi', 'Iasym', 'absIc', 'Irot', 'org', 'absSI', 'weak', 'Iunst']
+E_n    +1.00 -0.99 -0.62 +0.62 +0.41 +0.46 +0.71 -0.78 +0.73
+phi    -0.99 +1.00 +0.63 -0.62 -0.32 -0.48 -0.70 +0.83 -0.75
+Iasym  -0.62 +0.63 +1.00 -0.32 -0.45 -0.26 -0.44 +0.59 -0.78
+absIc  +0.62 -0.62 -0.32 +1.00 -0.19 +0.94 +0.83 -0.76 +0.13
+Irot   +0.41 -0.32 -0.45 -0.19 +1.00 -0.43 -0.10 -0.02 +0.55
+org    +0.46 -0.48 -0.26 +0.94 -0.43 +1.00 +0.82 -0.66 +0.01
+absSI  +0.71 -0.70 -0.44 +0.83 -0.10 +0.82 +1.00 -0.73 +0.32
+weak   -0.78 +0.83 +0.59 -0.76 -0.02 -0.66 -0.73 +1.00 -0.45
+Iunst  +0.73 -0.75 -0.78 +0.13 +0.55 +0.01 +0.32 -0.45 +1.00
+
+### rv91_outflow_timeseries.py
+inflow 48 run-bands: Spearman(E/Up2, phi_lv) = -0.965 ; Pearson(log E_n, phi) = -0.944
+R0013 time_s ['depth_m'] 0-30s: 0.53mm/s h=100 | 30-60s: 0.45mm/s h=98 | 60-120s: 0.38mm/s h=96 | 120-180s: 0.33mm/s h=92 | 180-300s: 0.30mm/s h=88 | 300-450s: 0.28mm/s h=81 | 450-600s: 0.28mm/s h=74 | 600-900s: 0.28mm/s h=63 | 900-1200s: 0.29mm/s h=52 | 1200-1800s: 0.34mm/s h=39
+R0016 time_s ['depth_m'] 0-30s: 0.61mm/s h=100 | 30-60s: 0.54mm/s h=99 | 60-120s: 0.48mm/s h=97 | 120-180s: 0.42mm/s h=95 | 180-300s: 0.38mm/s h=91 | 300-450s: 0.34mm/s h=85 | 450-600s: 0.31mm/s h=79 | 600-900s: 0.31mm/s h=70 | 900-1200s: 0.30mm/s h=61 | 1200-1800s: 0.36mm/s h=48 | 1800-3000s: 0.41mm/s h=35
+R0017 time_s ['depth_m'] 0-30s: 0.81mm/s h=99 | 30-60s: 0.71mm/s h=97 | 60-120s: 0.58mm/s h=92 | 120-180s: 0.47mm/s h=86 | 180-300s: 0.38mm/s h=78 | 300-450s: 0.31mm/s h=66 | 450-600s: 0.29mm/s h=56 | 600-900s: 0.52mm/s h=42 | 900-1200s: 0.69mm/s h=31
+R0020 time_s ['depth_m'] 0-30s: 0.88mm/s h=99 | 30-60s: 0.76mm/s h=97 | 60-120s: 0.63mm/s h=92 | 120-180s: 0.53mm/s h=87 | 180-300s: 0.43mm/s h=78 | 300-450s: 0.37mm/s h=67 | 450-600s: 0.36mm/s h=57 | 600-900s: 0.70mm/s h=43 | 900-1200s: 0.90mm/s h=32
+R0021 time_s ['depth_m'] 0-30s: 1.28mm/s h=98 | 30-60s: 1.10mm/s h=94 | 60-120s: 0.90mm/s h=87 | 120-180s: 0.69mm/s h=77 | 180-300s: 0.51mm/s h=66 | 300-450s: 0.73mm/s h=52 | 450-600s: 3.15mm/s h=38
+R0022 time_s ['depth_m'] 0-30s: 1.19mm/s h=98 | 30-60s: 1.02mm/s h=94 | 60-120s: 0.84mm/s h=88 | 120-180s: 0.65mm/s h=79 | 180-300s: 0.47mm/s h=67 | 300-450s: 0.66mm/s h=53 | 450-600s: 2.60mm/s h=38
+R0023 time_s ['depth_m'] 0-30s: 1.23mm/s h=98 | 30-60s: 1.04mm/s h=94 | 60-120s: 0.81mm/s h=87 | 120-180s: 0.60mm/s h=78 | 180-300s: 0.43mm/s h=67 | 300-450s: 0.55mm/s h=53 | 450-600s: 1.67mm/s h=39
+R0024 time_s ['depth_m'] 0-30s: 1.50mm/s h=98 | 30-60s: 1.25mm/s h=94 | 60-120s: 0.95mm/s h=87 | 120-180s: 0.71mm/s h=78 | 180-300s: 0.51mm/s h=66 | 300-450s: 0.52mm/s h=52 | 450-600s: 0.88mm/s h=38
+
+### rv92_discharge_formation.py
+R0001 low 4/16 Q55=0.274 L/s SI0=-0.47 hform=51.40 SIdeep=-0.69 Gq=2.25 Urms=0.92 cm/s
+R0002 low 4/20 Q55=0.285 L/s SI0=-0.05 hform=NaN SIdeep=-0.28 Gq=0.82 Urms=0.96 cm/s
+R0003 low 4/21 Q55=0.278 L/s SI0=-0.02 hform=65.89 SIdeep=-0.71 Gq=2.51 Urms=1.01 cm/s
+R0004 low 4/22 Q55=0.256 L/s SI0=-0.26 hform=51.21 SIdeep=-0.68 Gq=2.17 Urms=0.90 cm/s
+R0005 medium 4/16 Q55=0.487 L/s SI0=+0.46 hform=45.50 SIdeep=+0.73 Gq=2.62 Urms=1.95 cm/s
+R0006 medium 4/20 Q55=0.513 L/s SI0=+0.51 hform=45.71 SIdeep=+0.74 Gq=2.64 Urms=1.95 cm/s
+R0007 medium 4/21 Q55=0.461 L/s SI0=-0.00 hform=NaN SIdeep=+0.32 Gq=0.91 Urms=1.79 cm/s
+R0008 medium 4/22 Q55=0.470 L/s SI0=-0.29 hform=39.91 SIdeep=-0.73 Gq=2.42 Urms=1.82 cm/s
+R0009 high 4/16 Q55=0.797 L/s SI0=+0.43 hform=36.93 SIdeep=+0.75 Gq=3.10 Urms=3.36 cm/s
+R0010 high 4/20 Q55=0.786 L/s SI0=+0.63 hform=31.70 SIdeep=+0.75 Gq=3.10 Urms=3.35 cm/s
+R0011 high 4/21 Q55=0.773 L/s SI0=-0.03 hform=46.81 SIdeep=+0.72 Gq=2.83 Urms=3.21 cm/s
+R0012 high 4/22 Q55=0.731 L/s SI0=+0.65 hform=30.99 SIdeep=+0.75 Gq=2.88 Urms=3.12 cm/s
