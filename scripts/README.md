@@ -27,6 +27,30 @@ The scripts are intentionally coarse-grained. Detailed logic should live in `src
   Makes a quick-look figure for one run from `frame_metrics.mat`.
   This is for exploratory inspection, not for final paper figures.
 
+- `s39_plot_reattachment_vs_depth.m`
+  Reattachment length R/dB against water depth for several inflow runs, one
+  panel per flow level (runs without reattachment left out). Needs
+  `secondary_metrics.mat` from `shonai/metrics/secondary/s38_compute_reattachment_divergence.m`.
+
+- `s41_plot_divergence_sign_map.m`
+  Up/down-welling map of one inflow run: time-mean D' = D - D_ref on the basin
+  plan view, one panel per depth band. Needs `pivlab_single.mat` and the same
+  `secondary_metrics.mat`.
+
+- `s42_plot_divergence_sign_timeseries.m`
+  Time series of the up/down-welling area fractions of one run (inflow or
+  outflow). Block-mean D' (30 s) against a detection limit from the measured
+  single-frame noise of D; cells are split into up / down / ~0 confirmed
+  (|D'| < eps) / undetectable; also writes `divergence_sign_blocks.csv`.
+  Needs the same inputs as `s41`.
+
+- `s43_plot_divergence_sign_frequency_map.m`
+  Where up/down-welling occurs most often: per cell and depth band, the
+  fraction of 30 s blocks with block-mean D' beyond a threshold; writes the
+  largest high-frequency regions to `divergence_sign_hotspots.csv`. Extra rows
+  show where D' is confirmed ~0 and where it is undetectable.
+  Same inputs as `s41`.
+
 - `s40_make_paper_figures.m`
   Planned entry point for generating paper figures from derived outputs.
   Important: this script is currently a placeholder and is not yet implemented.
